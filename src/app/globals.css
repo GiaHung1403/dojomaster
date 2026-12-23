@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family:
+      "Be Vietnam Pro",
+      "Plus Jakarta Sans",
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      sans-serif;
+  }
+}
+
+.font-bio {
+  font-family:
+    "Be Vietnam Pro",
+    "Plus Jakarta Sans",
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+/* Japanese Seigaiha subtle wave overlay for Bio Hero Header */
+.seigaiha-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.14' stroke-width='1.15'%3E%3Cpath d='M0 32a16 16 0 0 1 32 0M6 32a10 10 0 0 1 20 0M12 32a4 4 0 0 1 8 0'/%3E%3Cpath d='M32 32a16 16 0 0 1 32 0M38 32a10 10 0 0 1 20 0M44 32a4 4 0 0 1 8 0'/%3E%3Cpath d='M-16 16a16 16 0 0 1 32 0M-10 16a10 10 0 0 1 20 0M-4 16a4 4 0 0 1 8 0'/%3E%3Cpath d='M16 16a16 16 0 0 1 32 0M22 16a10 10 0 0 1 20 0M28 16a4 4 0 0 1 8 0'/%3E%3Cpath d='M48 16a16 16 0 0 1 32 0M54 16a10 10 0 0 1 20 0M60 16a4 4 0 0 1 8 0'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 32px;
+}
+
+.seigaiha-overlay-dark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%230f172a' stroke-opacity='0.09' stroke-width='1.15'%3E%3Cpath d='M0 32a16 16 0 0 1 32 0M6 32a10 10 0 0 1 20 0M12 32a4 4 0 0 1 8 0'/%3E%3Cpath d='M32 32a16 16 0 0 1 32 0M38 32a10 10 0 0 1 20 0M44 32a4 4 0 0 1 8 0'/%3E%3Cpath d='M-16 16a16 16 0 0 1 32 0M-10 16a10 10 0 0 1 20 0M-4 16a4 4 0 0 1 8 0'/%3E%3Cpath d='M16 16a16 16 0 0 1 32 0M22 16a10 10 0 0 1 20 0M28 16a4 4 0 0 1 8 0'/%3E%3Cpath d='M48 16a16 16 0 0 1 32 0M54 16a10 10 0 0 1 20 0M60 16a4 4 0 0 1 8 0'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 32px;
+}
+
+@keyframes bio-shimmer {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  55%,
+  100% {
+    transform: translateX(260%) skewX(-18deg);
+  }
+}
+
+.bio-shimmer-sweep {
+  animation: bio-shimmer 3.2s ease-in-out infinite;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .printable-area,
+  .printable-area * {
+    visibility: visible;
+  }
+
+  .printable-area {
+    position: fixed;
+    inset: 0;
+    margin: 0 auto !important;
+    padding: 24px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    border: none !important;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js & OpenNext
+.next/
+out/
+.open-next/
+
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars
+
+# Environment
+.env
+.env*.local
+
+# OS & Debug
+.DS_Store
+*.log
+npm-debug.log*
+
+# Production DB export (chứa data thật)
+database/prod-backup.sql
+
+# TypeScript build info
+*.tsbuildinfo

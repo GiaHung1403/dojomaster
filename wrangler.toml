@@ -1,0 +1,24 @@
+name = "dojomaster"
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Nếu dùng @opennextjs/cloudflare
+main = ".open-next/worker.js"
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+# Cloudflare D1 Database Binding
+[[d1_databases]]
+binding = "DB"
+database_name = "dojomaster-db"
+database_id = "22c142e9-3f32-4fe0-887c-ffc105229037"
+
+# Cloudflare R2 Bucket Binding (lưu ảnh Bio & Avatar)
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "dojomaster-media"
+
+[vars]
+NEXT_PUBLIC_APP_URL = "https://dojomaster.justtech.workers.dev"
+# NEXT_PUBLIC_R2_PUBLIC_URL = "https://pub-REPLACE_WITH_YOUR_R2_DOMAIN.r2.dev"
